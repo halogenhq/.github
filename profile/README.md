@@ -13,7 +13,7 @@ Describe a form and a table for a model. Halogen gives you the pages, and your p
 
 | Repository | |
 |---|---|
-| [halogen](https://github.com/halogenhq/halogen) | The panel for Laravel PHP, Rust and Go, with its docs and demo |
+| [halogen](https://github.com/halogenhq/halogen) | The panel for Laravel Rust, Go and PHP, with its docs and demo |
 | [plugins](https://github.com/halogenhq/plugins) | The plugin directory, and how to list your own |
 | [plugin-template](https://github.com/halogenhq/plugin-template) | A plugin to start from |
 
