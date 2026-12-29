@@ -15,6 +15,5 @@ Describe a form and a table for a model. Halogen gives you the pages, and your p
 |---|---|
 | [halogen](https://github.com/halogenhq/halogen) | The panel for Laravel Rust, Go and PHP, with its docs and demo |
 | [plugins](https://github.com/halogenhq/plugins) | The plugin directory, and how to list your own |
-| [plugin-template](https://github.com/halogenhq/plugin-template) | A plugin to start from |
 
 **Official plugins:** [Permissions](https://github.com/halogenhq/halogen-permissions) · [Settings](https://github.com/halogenhq/halogen-settings) · [Media Library](https://github.com/halogenhq/halogen-media-library) · [Tags](https://github.com/halogenhq/halogen-tags) · [Translatable](https://github.com/halogenhq/halogen-translatable) · [Operations](https://github.com/halogenhq/halogen-operations) · [Backup](https://github.com/halogenhq/halogen-backup) · [Health](https://github.com/halogenhq/halogen-health)
